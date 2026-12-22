@@ -1,0 +1,7 @@
+LIST YANG HARUS SELESAI
+
+
+1. Memastikan Navigasi (Depan, Belakang, Kanan, Kiri, Belokkanan1, Belokkanan2, Belokkiri1, Belokkiri2, Putarkiri, Putarkanan)
+2. Memasang Sensor Yang Berhubungan dengan Navigasi (Sensor Jarak, Sensor Sharp, Sensor Garis)
+3. Memasang Deteksi Api (Sensor UVTron, Sensor Photodioda)
+4. Memasang Extinguiser CO2 (Inflator Belum dapat, Tabung Gas sudah ada 3 buah, Membuat selang dapat mengubah arah untuk CO2 dan Algoritma lain yang lebih baik)
