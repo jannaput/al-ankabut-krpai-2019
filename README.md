@@ -8,8 +8,6 @@ Development files of **Al-Ankabut V3.0**, the hexapod fire-fighting robot of Uni
 
 This repository is the **2019 work-in-progress archive** ("OnGoing"). It builds on the 2018 robot ([al-ankabut-krpai-2018](https://github.com/jannaput/al-ankabut-krpai-2018)) and adds new electronics and a redesigned laser-cut frame. Files are published **as they were** — code was not modified.
 
-![Al-Ankabut team with the robot in front of the UNP Auditorium](DOCUMENTATION/full-team.jpg)
-
 ## What is new compared with 2018
 
 | Area | Files |
@@ -33,7 +31,7 @@ WIRING/              EAGLE .sch / .brd files
 PRINT/               PCB/panel PDFs for printing
 DESIGN/              laser-cut frame drawings
 DATA/                component list
-DOCUMENTATION/       team and robot photos
+DOCUMENTATION/       photo archive (team, robots, workshop)
 ```
 
 ## Robot overview
@@ -59,6 +57,6 @@ Developed by the UKRO KM UNP KRPAI team, 2019.
 
 - **My role:** core team member (Widya Janatul Putri)
 
-See [DOCUMENTATION/](DOCUMENTATION/README.md) for the photo gallery.
+Photo archive: [DOCUMENTATION/](DOCUMENTATION/README.md)
 
 Third-party libraries included in the folders (e.g. `DynamixelSerial`, `TPA81`) belong to their original authors.
